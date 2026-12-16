@@ -1,5 +1,3 @@
-"""Các hàm dùng chung cho TSP đối xứng."""
-
 import math
 
 
