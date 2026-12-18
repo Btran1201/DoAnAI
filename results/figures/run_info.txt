@@ -1,0 +1,9 @@
+Thời điểm: 2026-12-13T07:32:25
+Python: 3.14.8
+Hệ điều hành: Windows-11-10.0.26300-SP0
+Bộ xử lý: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel
+Tham số: {'case': 'all', 'runs': 30, 'mcn': 1000, 'out': 'results/chinh_thuc', 'quick': False, 'no_figures': False}
+quick=False
+effective_runs=30
+effective_mcn=1000
+case_options={'1': {}, '2': {'data_seeds': (1, 2, 3)}, '3': {}, '4': {}}
